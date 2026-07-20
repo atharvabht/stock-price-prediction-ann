@@ -143,7 +143,7 @@ This project demonstrates:
 **Atharva Bhat**
 
 - GitHub: https://github.com/atharvabht
-- LinkedIn: *(Add your LinkedIn profile here)*
+- LinkedIn: https://www.linkedin.com/in/atharvabhat/
 
 ---
 
